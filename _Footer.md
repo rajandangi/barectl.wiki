@@ -1,0 +1,1 @@
+Barectl operator handbook. [Repository docs](https://github.com/rajandangi/barectl/tree/main/docs) contain maintained operational details and qualification evidence. [Report a documentation issue](https://github.com/rajandangi/barectl/issues).
