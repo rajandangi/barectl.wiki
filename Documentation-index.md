@@ -10,7 +10,7 @@ Choose a task below. These links open the maintained documents on `main`; for an
 | Create an account or recover a password | [Operator accounts](https://github.com/rajandangi/barectl#operator-accounts) |
 | Register an SSH alias | [SSH alias registration](https://github.com/rajandangi/barectl/blob/main/docs/ssh-aliases.md) |
 | Understand discovery and connection failures | [SSH connections and discovery](https://github.com/rajandangi/barectl/blob/main/docs/ssh-connections.md) |
-| Follow the first hosting journey | [Host your first PHP site](https://github.com/rajandangi/barectl/blob/5744b45ece857ce426358c2b2e8dd6d80172fd37/docs/first-site.md) |
+| Follow the first hosting journey | [Host your first PHP site](https://github.com/rajandangi/barectl/blob/main/docs/first-site.md) |
 | Navigate server and site pages | [Dashboard workflows](https://github.com/rajandangi/barectl/blob/main/docs/dashboard-workflows.md) |
 | Prepare Nginx, PHP or a database engine | [Bootstrapping a server](https://github.com/rajandangi/barectl/blob/main/docs/bootstrap.md) |
 | Create or finish a PHP site | [PHP sites](https://github.com/rajandangi/barectl/blob/main/docs/sites.md) |
@@ -39,4 +39,4 @@ A specification describes intended behavior. A qualification record describes te
 
 ## Maintaining the Wiki
 
-Follow the repository's [documentation and Wiki maintenance rules](https://github.com/rajandangi/barectl/blob/5744b45ece857ce426358c2b2e8dd6d80172fd37/CONTRIBUTING.md#documentation-and-wiki-maintenance). They identify the source for each topic, how to review changes and when to update Wiki navigation.
+Follow the repository's [documentation and Wiki maintenance rules](https://github.com/rajandangi/barectl/blob/main/CONTRIBUTING.md#documentation-and-wiki-maintenance). They identify the source for each topic, how to review changes and when to update Wiki navigation.

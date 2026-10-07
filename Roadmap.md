@@ -1,6 +1,6 @@
 # Roadmap
 
-Read the maintained [Barectl roadmap](https://github.com/rajandangi/barectl/blob/5744b45ece857ce426358c2b2e8dd6d80172fd37/ROADMAP.md) for milestone scope and planned direction.
+Read the maintained [Barectl roadmap](https://github.com/rajandangi/barectl/blob/main/ROADMAP.md) for milestone scope and planned direction.
 
 - [Current capabilities](https://github.com/rajandangi/barectl#current-status) describes implemented behavior.
 - [GitHub Issues](https://github.com/rajandangi/barectl/issues) tracks implementation priorities and ticket state.

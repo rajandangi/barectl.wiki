@@ -11,4 +11,4 @@ Barectl is an open-source, agentless dashboard for discovering and managing nati
 
 ## Maintained documentation
 
-Full guides, specifications, architecture decisions and qualification records live in the [repository](https://github.com/rajandangi/barectl/tree/main/docs). This Wiki provides introductions and navigation. Follow the [documentation maintenance rules](https://github.com/rajandangi/barectl/blob/5744b45ece857ce426358c2b2e8dd6d80172fd37/CONTRIBUTING.md#documentation-and-wiki-maintenance) when making changes.
+Full guides, specifications, architecture decisions and qualification records live in the [repository](https://github.com/rajandangi/barectl/tree/main/docs). This Wiki provides introductions and navigation. Follow the [documentation maintenance rules](https://github.com/rajandangi/barectl/blob/main/CONTRIBUTING.md#documentation-and-wiki-maintenance) when making changes.
