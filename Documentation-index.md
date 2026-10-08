@@ -33,6 +33,7 @@ A specification describes intended behavior. A qualification record describes te
 - [Contributing](https://github.com/rajandangi/barectl/blob/main/CONTRIBUTING.md) and [quality checks](https://github.com/rajandangi/barectl/blob/main/docs/quality.md).
 - [Architecture](https://github.com/rajandangi/barectl/blob/main/docs/architecture.md), [domain vocabulary](https://github.com/rajandangi/barectl/blob/main/CONTEXT.md) and [architecture decisions](https://github.com/rajandangi/barectl/tree/main/docs/adr).
 - [Discovery specification](https://github.com/rajandangi/barectl/blob/main/docs/v0.1.md), [bootstrap specification](https://github.com/rajandangi/barectl/blob/main/docs/v0.2.md) and [PHP sites specification](https://github.com/rajandangi/barectl/blob/main/docs/v0.3.md).
+- [Planned Laravel v0.5 specification](https://github.com/rajandangi/barectl/blob/main/docs/v0.5.md), [native design](https://github.com/rajandangi/barectl/blob/main/docs/laravel-native-design.md) and [competitor analysis](https://github.com/rajandangi/barectl/blob/main/docs/laravel-competitor-analysis.md).
 - [Frontend assets](https://github.com/rajandangi/barectl/blob/main/docs/frontend-assets.md) and [official documentation sources](https://github.com/rajandangi/barectl/blob/main/docs/documentation-sources.md).
 - [GitHub Issues](https://github.com/rajandangi/barectl/issues) for specifications, implementation tickets and bugs.
 - [Security reporting](https://github.com/rajandangi/barectl/blob/main/SECURITY.md) for the private vulnerability-reporting process.
