@@ -23,6 +23,7 @@ Choose a task below. These links open the maintained documents on `main`; for an
 
 ## Capabilities and evidence
 
+- [Test budget qualification](https://github.com/rajandangi/barectl/blob/main/docs/test-budget-qualification.md), which records timing targets, measured qualification and cache scope.
 - [Roadmap](https://github.com/rajandangi/barectl/wiki/Roadmap) and [published releases](https://github.com/rajandangi/barectl/releases).
 - [v0.2 qualification](https://github.com/rajandangi/barectl/blob/main/docs/v0.2-qualification.md), [v0.3 qualification](https://github.com/rajandangi/barectl/blob/main/docs/v0.3-qualification.md) and [v0.4 qualification](https://github.com/rajandangi/barectl/blob/main/docs/v0.4-qualification.md), which lists the WordPress combinations that have evidence.
 - [Dashboard qualification](https://github.com/rajandangi/barectl/blob/main/docs/dashboard-qualification.md) and [convention qualification](https://github.com/rajandangi/barectl/blob/main/docs/convention-qualification.md).
