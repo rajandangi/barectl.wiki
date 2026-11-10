@@ -11,7 +11,6 @@ These guides track the development branch. For a released version, select its ta
 | Connect over SSH and confirm the host identity | [Saved server connections](https://github.com/rajandangi/barectl/blob/main/docs/saved-server-connections.md) |
 | Set up Ubuntu with Caddy and Nix | [Server setup](https://github.com/rajandangi/barectl/blob/main/docs/bootstrap.md) |
 | Create your first site | [First-site walkthrough](https://github.com/rajandangi/barectl/blob/main/docs/first-site.md) |
-| Upgrade from 0.4.x to 1.0 | [Upgrade guide](https://github.com/rajandangi/barectl/blob/v1.0.0/docs/upgrade.md) |
 
 ## Run sites
 
