@@ -1,14 +1,14 @@
 # Barectl documentation
 
-Barectl is an open-source, agentless dashboard for discovering and managing native Linux web servers over SSH. The [README](https://github.com/rajandangi/barectl) introduces the project and lists its current capabilities.
+**Lose the dashboard? Reconnect and keep managing your server.**
 
-## Start here
+Barectl hosts PHP, WordPress, and Laravel on your own servers. A fresh installation can reconnect over SSH and rediscover supported sites and services without the old dashboard database. Your sites and scheduled jobs keep running while Barectl is closed.
 
-1. [Install Barectl and start its worker](https://github.com/rajandangi/barectl#run-locally).
-2. [Host your first PHP site](https://github.com/rajandangi/barectl/wiki/Host-your-first-PHP-site).
-3. Find a specific operation or contributor guide in the [Documentation index](https://github.com/rajandangi/barectl/wiki/Documentation-index).
-4. Explore the [Roadmap](https://github.com/rajandangi/barectl/wiki/Roadmap) and [published releases](https://github.com/rajandangi/barectl/releases).
+![New computer. Same server. A fresh Barectl install connects over authorized SSH and rediscovers supported sites and services without importing the old dashboard database.](https://raw.githubusercontent.com/rajandangi/barectl/main/docs/images/barectl-banner.jpg)
 
-## Maintained documentation
+- **New installation** · [Run Barectl locally](https://github.com/rajandangi/barectl#run-locally) and [host your first PHP site](https://github.com/rajandangi/barectl/wiki/Host-your-first-PHP-site).
+- **Existing installation** · [Upgrade from 0.4.x to 1.0](https://github.com/rajandangi/barectl/blob/v1.0.0/docs/upgrade.md) or check the [published releases](https://github.com/rajandangi/barectl/releases).
+- **Day-to-day work** · Find the guide for your task in the [documentation index](https://github.com/rajandangi/barectl/wiki/Documentation-index).
+- **Project plans** · See the [roadmap](https://github.com/rajandangi/barectl/wiki/Roadmap).
 
-Full guides, specifications, architecture decisions and qualification records live in the [repository](https://github.com/rajandangi/barectl/tree/main/docs). This Wiki provides introductions and navigation. Follow the [documentation maintenance rules](https://github.com/rajandangi/barectl/blob/main/CONTRIBUTING.md#documentation-and-wiki-maintenance) when making changes.
+The guides live alongside the code in the [repository](https://github.com/rajandangi/barectl/tree/main/docs).

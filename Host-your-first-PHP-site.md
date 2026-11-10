@@ -1,7 +1,6 @@
 # Host your first PHP site
 
-Follow the maintained [first-site walkthrough](https://github.com/rajandangi/barectl/blob/main/docs/first-site.md) in the repository.
+Connect a fresh Ubuntu 26.04 LTS server over SSH, confirm its fingerprint, install the Barectl foundation, and create a PHP site served over HTTPS by Caddy.
 
-It walks through connecting a server, preparing hosting, creating a PHP site, adding an optional database, enabling HTTPS and inspecting operation outcomes. Each step links to its detailed prerequisites and recovery guidance.
-
-Use documentation for the version you run. The [release listing](https://github.com/rajandangi/barectl/releases) identifies published versions; select the corresponding tag when reading an older release's instructions.
+- [First-site walkthrough for v1.0.0](https://github.com/rajandangi/barectl/blob/v1.0.0/docs/first-site.md)
+- [First-site walkthrough for the development branch](https://github.com/rajandangi/barectl/blob/main/docs/first-site.md)
