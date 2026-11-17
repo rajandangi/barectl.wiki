@@ -8,6 +8,7 @@ These guides track the development branch. For a released version, select its ta
 | --- | --- |
 | Install Barectl and start the worker | [Run locally](https://github.com/rajandangi/barectl#run-locally) |
 | Manage accounts and recover a password | [Operator accounts](https://github.com/rajandangi/barectl/blob/main/docs/operator-accounts.md) |
+| Refresh a server from the local terminal or automation | [Refresh server CLI](https://github.com/rajandangi/barectl/blob/main/docs/cli.md) |
 | Connect over SSH and confirm the host identity | [Saved server connections](https://github.com/rajandangi/barectl/blob/main/docs/saved-server-connections.md) |
 | Set up Ubuntu with Caddy and Nix | [Server setup](https://github.com/rajandangi/barectl/blob/main/docs/bootstrap.md) |
 | Create your first site | [First-site walkthrough](https://github.com/rajandangi/barectl/blob/main/docs/first-site.md) |
