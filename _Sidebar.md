@@ -5,7 +5,6 @@
 - [Documentation index](https://github.com/rajandangi/barectl/wiki/Documentation-index)
 - [Roadmap](https://github.com/rajandangi/barectl/wiki/Roadmap)
 
-- [Upgrade Barectl](https://github.com/rajandangi/barectl/blob/v1.2.0/docs/upgrade.md)
 - [Journal retention](https://github.com/rajandangi/barectl/blob/main/docs/logs.md#retention)
 - [Refresh server CLI](https://github.com/rajandangi/barectl/blob/main/docs/cli.md)
 

@@ -7,7 +7,7 @@ Barectl hosts PHP, WordPress, and Laravel on your own servers. A fresh installat
 ![New computer. Same server. A fresh Barectl install connects over authorized SSH and rediscovers supported sites and services without importing the old dashboard database.](https://raw.githubusercontent.com/rajandangi/barectl/main/docs/images/barectl-banner.jpg)
 
 - **Get started** · [Run Barectl locally](https://github.com/rajandangi/barectl#run-locally) and [host your first PHP site](https://github.com/rajandangi/barectl/wiki/Host-your-first-PHP-site).
-- **Latest release** · [Barectl v1.2.0](https://github.com/rajandangi/barectl/releases/tag/v1.2.0). Read the [controller and retained-history upgrade limits](https://github.com/rajandangi/barectl/blob/v1.2.0/docs/upgrade.md#mixed-controller-versions) before upgrading.
+- **Latest release** · [Barectl v1.2.0](https://github.com/rajandangi/barectl/releases/tag/v1.2.0).
 - **Day-to-day work** · Find the guide for your task in the [documentation index](https://github.com/rajandangi/barectl/wiki/Documentation-index).
 - **Project plans** · See the [roadmap](https://github.com/rajandangi/barectl/wiki/Roadmap).
 
