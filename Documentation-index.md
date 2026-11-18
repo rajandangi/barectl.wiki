@@ -29,6 +29,7 @@ These guides track the development branch. For a released version, select its ta
 
 ## Capabilities and evidence
 
+- [v1.2.0 qualification](https://github.com/rajandangi/barectl/blob/v1.2.0/docs/v1.2.0-qualification.md) · [Upgrade and controller compatibility](https://github.com/rajandangi/barectl/blob/v1.2.0/docs/upgrade.md) · [Refresh server CLI](https://github.com/rajandangi/barectl/blob/v1.2.0/docs/cli.md)
 - [v1.1.0 qualification](https://github.com/rajandangi/barectl/blob/v1.1.0/docs/v1.1.0-qualification.md) · [Upgrade and controller compatibility](https://github.com/rajandangi/barectl/blob/v1.1.0/docs/upgrade.md) · [Native contract version 2](https://github.com/rajandangi/barectl/blob/v1.1.0/docs/contracts.md)
 
 - [v1.0.1 qualification](https://github.com/rajandangi/barectl/blob/v1.0.1/docs/v1.0.1-qualification.md) · [Upgrade guide](https://github.com/rajandangi/barectl/blob/v1.0.1/docs/upgrade.md)
