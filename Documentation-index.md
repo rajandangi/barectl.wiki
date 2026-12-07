@@ -29,6 +29,7 @@ These guides track the development branch. For a released version, select its ta
 
 ## Capabilities and evidence
 
+- [v1.3.3 qualification](https://github.com/rajandangi/barectl/blob/v1.3.3/docs/v1.3.3-qualification.md)
 - [v1.3.2 qualification](https://github.com/rajandangi/barectl/blob/v1.3.2/docs/v1.3.2-qualification.md)
 - [v1.3.1 qualification](https://github.com/rajandangi/barectl/blob/v1.3.1/docs/v1.3.1-qualification.md)
 - [v1.3.0 qualification](https://github.com/rajandangi/barectl/blob/v1.3.0/docs/v1.3.0-qualification.md) · [Upstream fixes and TCP reachability](https://github.com/rajandangi/barectl/blob/v1.3.0/docs/security.md#upstream-fixes-and-tcp-reachability) · [Recovery guarantees](https://github.com/rajandangi/barectl/blob/v1.3.0/docs/recovery-guarantees.md)
